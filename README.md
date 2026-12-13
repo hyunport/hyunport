@@ -1,15 +1,15 @@
 ## 🛠 Personal Projects
 
-- **ohyun-bot** — 팀 프로젝트의 귀찮은 일을 대신 챙겨 주는 개인 업무 봇
-- **chat-memory** — AI와 나눈 대화를 모아 두고 다시 찾아 쓰는 검색 시스템
+- [**ohyun-bot**](https://github.com/hyunport/ohyun-bot) — 팀 프로젝트의 귀찮은 일을 대신 챙겨 주는 개인 업무 봇
+- [**chat-memory**](https://github.com/hyunport/chat-memory) — AI와 나눈 대화를 모아 두고 다시 찾아 쓰는 검색 시스템
 
 ## 🤝 Team Projects
 
-- **청약 안내** — 공공임대·분양 청약 정보를 한곳에 모아 알려 주는 서비스
-- **살래? 말래?** — 종목을 검색하면 근거와 함께 설명하는 주식 정보 도우미
-- **게임 이벤트 오토힐링** — 게임 이벤트 기획을 검수하고 문제를 스스로 고치는 멀티 에이전트
-- **오케퐁** — 사내 IT 문의에 규정으로 답하고 어려운 건 담당자에게 넘기는 헬프데스크
-- **놀다가** — 축제를 찾고 안전하게 귀가하도록 돕는 서비스 (진행 중)
+- [**청약 안내**](https://github.com/hyunport/housing-subscription-team-project) — 공공임대·분양 청약 정보를 한곳에 모아 알려 주는 서비스
+- [**살래? 말래?**](https://github.com/hyunport/sallae-mallae-team-project) — 종목을 검색하면 근거와 함께 설명하는 주식 정보 도우미
+- [**게임 이벤트 오토힐링**](https://github.com/hyunport/game-event-autohealing-team-project) — 게임 이벤트 기획을 검수하고 문제를 스스로 고치는 멀티 에이전트
+- [**오케퐁**](https://github.com/hyunport/it-helpdesk-team-project) — 사내 IT 문의에 규정으로 답하고 어려운 건 담당자에게 넘기는 헬프데스크
+- [**놀다가**](https://github.com/yubeenjjang/Final3team) — 축제를 찾고 안전하게 귀가하도록 돕는 서비스 (진행 중)
 
 ## 🧰 Tech Stack
 
@@ -47,4 +47,4 @@
 
 ## 📚 Learning
 
-- **엔코아 AI 오케스트레이션 1기** · 2026.07 ~ 2027.01
+- [**엔코아 AI 오케스트레이션 1기** · 2026.07 ~ 2027.01](https://github.com/hyunport/aio-learning-log)
